@@ -1,0 +1,46 @@
+# Environment
+.env
+.venv/
+.venv/
+
+# Dependencies
+node_modules/
+
+# Data and logs
+data/*.csv
+data/*.xlsx
+!data/sample_*.csv
+!data/sample_*.xlsx
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# Score and metrics (round metadata)
+score.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+test_output/
+final_test/
+
+# Benchmark results
+.benchmarks/
